@@ -1,6 +1,6 @@
 cask "duodisplay" do
-  version "1.5"
-  sha256 "4785ab8c72a8bf014a541affdc70a0f135602a3ee46ba455869792007d9673be"
+  version "1.6"
+  sha256 "f229067c60fcfa842bc5cf347c2c56104bcabbc2db48fc5255f5dda1f1bcac5a"
 
   url "https://github.com/LB26121/DuoDisplay/releases/download/v#{version}/DuoDisplay-#{version}.zip"
   name "DuoDisplay"
